@@ -55,7 +55,7 @@ dockerd-rootless-setuptool.sh install
 Docker bootstrap
 
 ```sh
-curl https://raw.githubusercontent.com/ChillarAnand/init/main/docker_init.sh | bash
+curl https://raw.githubusercontent.com/ChillarAnand/init/main/archived/docker_init.sh | bash
 ```
 
 
