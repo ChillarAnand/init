@@ -1,4 +1,4 @@
-#!/usr/bin/env -S /Users/anand/.local/bin/uv run --script
+#!/usr/bin/env -S uv run --script
 
 # /// script
 # requires-python = ">=3.9"
@@ -7,10 +7,24 @@
 # ]
 # ///
 
-import os
+import random
+import subprocess
 from datetime import datetime, timezone
 
 from aw_client import ActivityWatchClient
+
+LOGO = "/Applications/ActivityWatch.app/Contents/Resources/aw_qt/media/logo/logo.png"
+QUOTES = [
+    "Time is what we use worst.",
+    "Lost time is never found again.",
+    "Time will not delay.",
+    "Schedule your priorities.",
+    "Time is the most valuable thing to spend.",
+    "We waste much of our time.",
+    "Your time is limited.",
+    "Make the days count.",
+    "Be mindful of time.",
+]
 
 
 def get_nonafk_events(client, timeperiods):
@@ -28,13 +42,19 @@ def main():
     events = get_nonafk_events(client, timeperiods)
 
     total_time_secs = sum(event["duration"] for event in events)
-    total_time_mins = total_time_secs / 60
-    hours, minutes = divmod(total_time_mins, 60)
-    minutes = round(minutes)
-    print(f"Screen Time: {hours} hours {minutes} minutes")
+    hours = total_time_secs / 3600
+    title = f"Screen Time: {hours:.1f} hours"
+    print(title)
 
     # show mac notification
-    os.system(f"osascript -e 'display notification \"{hours} hours {minutes} minutes\" with title \"Screen Time\"'")
+    subprocess.run(
+        [
+            "terminal-notifier",
+            "-title", title,
+            "-message", random.choice(QUOTES),
+            "-contentImage", LOGO,
+        ]
+    )
 
 
 if __name__ == "__main__":

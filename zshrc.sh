@@ -106,6 +106,7 @@ disk_clean() {
 alias dc=disk_clean
 
 # alias
+alias asg='aws sts get-caller-identity'
 alias bi='brew install'
 alias bl='brew list'
 alias bs='bench start'
@@ -330,8 +331,13 @@ gh() {
 }
 
 # weasyprint: find homebrew pango/glib
-export DYLD_FALLBACK_LIBRARY_PATH="/opt/homebrew/lib:$DYLD_FALLBACK_LIBRARY_PATH"
+[[ ":$DYLD_FALLBACK_LIBRARY_PATH:" == *":/opt/homebrew/lib:"* ]] || export DYLD_FALLBACK_LIBRARY_PATH="/opt/homebrew/lib${DYLD_FALLBACK_LIBRARY_PATH:+:$DYLD_FALLBACK_LIBRARY_PATH}"
 
 
 # Added by Antigravity CLI installer
 export PATH="/Users/anand/.local/bin:$PATH"
+
+test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
+
+# Added by Kiri: its docker and kiri commands (kiri setup --uninstall removes this)
+case ":$PATH:" in *":$HOME/.kiri/bin:"*) ;; *) export PATH="$PATH:$HOME/.kiri/bin" ;; esac

@@ -53,6 +53,10 @@ if ! osascript -e 'tell application "System Events" to get the name of every log
     osascript -e 'tell application "System Events" to make login item at end with properties {path:"/Applications/ActivityWatch.app", hidden:false}'
 fi
 
+# hourly screen time notification (cron PATH is minimal, so set brew's)
+CRON_JOB="0 * * * * PATH=$(dirname "$(command -v brew)"):/usr/bin:/bin $INIT_DIR/activity_watch_alerts.py"
+(crontab -l 2>/dev/null | grep -vF "activity_watch_alerts.py"; echo "$CRON_JOB") | crontab -
+
 command -v npm >/dev/null 2>&1 && npm install -g git-checkout-interactive
 
 # emacs
