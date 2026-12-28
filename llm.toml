@@ -25,3 +25,7 @@ hf = "unsloth/Qwen3.8-27B-GGUF:UD-Q4_K_XL"
 hf = "prism-ml/Ternary-Bonsai-2-27B-gguf"
 ctx = 32768
 args = ["--hf-file", "Ternary-Bonsai-2-27B-Q2_0.gguf","--temp", "1.0", "--top-p", "0.95", "--top-k", "20", "--min-p", "0.05", "--presence-penalty", "1.0"]
+
+[models.nemochonk]
+hf = "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF:IQ2_XS"
+args = ["--no-mmproj"]  # text only, saves 3.4 GB

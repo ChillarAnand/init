@@ -27,6 +27,9 @@ q4-35b bits="4": (serve "q4-35b-" + bits)
 # serve Qwen4-35B-A3B 4-bit with vision (image input in omp)
 q4-35b-v: (serve "q4-35b-v")
 
+# serve NemoChonk-Nano-95B-A7B 2.5-bit
+nemochonk: (serve "nemochonk")
+
 # serve Ternary-Bonsai-2-27B
 bonsai: (serve "bonsai")
 
