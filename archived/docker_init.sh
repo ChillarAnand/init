@@ -14,7 +14,7 @@ pip install pyflash glances
 # oh my zsh
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 
-INIT_DIR="$HOME/init"
+INIT_DIR="$HOME/projects/chillaranand/init"
 git clone https://github.com/chillaranand/init $INIT_DIR
 
 

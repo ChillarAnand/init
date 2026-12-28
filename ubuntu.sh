@@ -5,7 +5,7 @@ echo "Setting up ubuntu..."
 
 export DEBIAN_FRONTEND=noninteractive
 
-INIT_DIR="$HOME/init"
+INIT_DIR="$HOME/projects/chillaranand/init"
 PRIVATE_INIT_DIR="$HOME/cloud/private_init"
 
 # clone or update a git repo
@@ -24,7 +24,7 @@ backup() {
 
 # packages
 sudo apt update
-sudo apt install --yes byobu git trash-cli tree unzip vim zsh
+sudo apt install --yes byobu git trash-cli tree unzip vim zoxide zsh
 sudo apt install --yes nmap net-tools telnet iotop-c htop atop
 
 git_sync https://github.com/chillaranand/init "$INIT_DIR"

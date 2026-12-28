@@ -138,7 +138,7 @@ alias gpcf="git push origin HEAD -f"
 alias hgi='history | grep -i'
 alias i='brew install'
 alias im='curl https://raw.githubusercontent.com/ChillarAnand/init/main/mac.sh | bash'
-alias iml='sh ~/init/mac.sh'
+alias iml='sh ~/projects/chillaranand/init/mac.sh'
 alias ipi='sh ~/cloud/private_init/init.sh'
 alias ipy='ipython'
 alias jl='jupyter-lab'
@@ -151,7 +151,7 @@ alias l='eza --icons=always -lh'
 alias rf='trash'
 alias o='orbctl start'
 alias me='chmod +x'
-alias mi='sh ~/init/init_mac.sh'
+alias mi='sh ~/projects/chillaranand/init/init_mac.sh'
 alias naf='j avilpage.com; trash output; trash cache; nikola auto'
 alias p="ping 8.8.8.8"
 alias pf='python -m pip freeze'
@@ -234,8 +234,8 @@ export PATH="/Users/chillaranand/homebrew/opt/libpq/bin:$PATH"
 export ELECTRON_DEV=true
 export GOARCH="arm64"
 
-alias dbc='osascript ~/init/setDefaultBrowser.scpt chrome'
-alias dbb='osascript ~/init/setDefaultBrowser.scpt browser'
+alias dbc='osascript ~/projects/chillaranand/init/setDefaultBrowser.scpt chrome'
+alias dbb='osascript ~/projects/chillaranand/init/setDefaultBrowser.scpt browser'
 
 if [ -f ~/cloud/private_init/zshrc.sh ]; then
     source ~/cloud/private_init/zshrc.sh
@@ -336,6 +336,8 @@ gh() {
 
 # Added by Antigravity CLI installer
 export PATH="/Users/anand/.local/bin:$PATH"
+
+export CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1
 
 test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
 

@@ -6,7 +6,7 @@ echo "Setting up mac..."
 export HOMEBREW_NO_AUTO_UPDATE=1
 export HOMEBREW_NO_INTERACTIVE=1
 
-INIT_DIR="$HOME/init"
+INIT_DIR="$HOME/projects/chillaranand/init"
 PRIVATE_INIT_DIR="$HOME/cloud/private_init"
 
 # show full path in finder

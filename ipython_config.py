@@ -4,7 +4,7 @@ import os
 
 
 print('Loading custom config...')
-init_file = os.path.expanduser('~/init/ipython_init.py')
+init_file = os.path.expanduser('~/projects/chillaranand/init/ipython_init.py')
 
 c.InteractiveShellApp.extensions = ['autoreload']
 
