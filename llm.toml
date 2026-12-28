@@ -7,13 +7,13 @@ default = "q35b"
 hf = "unsloth/Qwen3.6-35B-A3B-GGUF:UD-Q4_K_M"
 mlx = "mlx-community/Qwen3.6-35B-A3B-4bit"
 
-[models.q4-35b-4]
+[models.qwen4-35b-a3b-4]
 hf = "unsloth/Qwen4-35B-A3B-GGUF:UD-Q4_K_M"
 
-[models.q4-35b-3]
+[models.qwen4-35b-a3b-3]
 hf = "unsloth/Qwen4-35B-A3B-GGUF:UD-Q3_K_XL"
 
-[models.q4-35b-v]
+[models.qwen4-35b-a3b-v]
 hf = "unsloth/Qwen4-35B-A3B-GGUF:UD-Q4_K_M"
 id = "unsloth/Qwen4-35B-A3B-GGUF:UD-Q4_K_M-vision"  # distinct omp id, same weights
 vision = true
@@ -25,6 +25,14 @@ hf = "unsloth/Qwen3.8-27B-GGUF:UD-Q4_K_XL"
 hf = "prism-ml/Ternary-Bonsai-2-27B-gguf"
 ctx = 32768
 args = ["--hf-file", "Ternary-Bonsai-2-27B-Q2_0.gguf","--temp", "1.0", "--top-p", "0.95", "--top-k", "20", "--min-p", "0.05", "--presence-penalty", "1.0"]
+
+[models.glimmer-6]
+hf = "unsloth/Muse-Glimmer-1.5-30B-GGUF:UD-Q6_K_XL"
+args = ["--temp", "1.0", "--top-p", "0.95", "--top-k", "64"]
+
+[models.glimmer-4]
+hf = "unsloth/Muse-Glimmer-1.5-30B-GGUF:UD-Q4_K_XL"
+args = ["--temp", "1.0", "--top-p", "0.95", "--top-k", "64"]
 
 [models.nemochonk]
 hf = "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF:IQ2_XS"

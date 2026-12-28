@@ -22,10 +22,13 @@ q27b: (serve "q27b")
 q35b: (serve "q35b")
 
 # serve Qwen4-35B-A3B, bits=3|4
-q4-35b bits="4": (serve "q4-35b-" + bits)
+qwen4-35b-a3b bits="4": (serve "qwen4-35b-a3b-" + bits)
 
 # serve Qwen4-35B-A3B 4-bit with vision (image input in omp)
-q4-35b-v: (serve "q4-35b-v")
+qwen4-35b-a3b-v: (serve "qwen4-35b-a3b-v")
+
+# serve Muse-Glimmer-1.5-30B, bits=4|6 (4bit also works)
+glimmer bits="6": (serve "glimmer-" + trim_end_match(bits, "bit"))
 
 # serve NemoChonk-Nano-95B-A7B 2.5-bit
 nemochonk: (serve "nemochonk")
