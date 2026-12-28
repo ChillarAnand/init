@@ -314,7 +314,7 @@ export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 
 # npm global path
-export PATH="$(npm prefix -g)/bin:$PATH"
+command -v npm >/dev/null && export PATH="$(npm prefix -g)/bin:$PATH"
 
 export PATH="$HOME/.agentmemory/bin:$HOME/.local/bin:$PATH"
 
