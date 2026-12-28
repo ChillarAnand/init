@@ -151,7 +151,6 @@ alias l='eza --icons=always -lh'
 alias rf='trash'
 alias o='orbctl start'
 alias me='chmod +x'
-alias mi='sh ~/projects/chillaranand/init/init_mac.sh'
 alias naf='j avilpage.com; trash output; trash cache; nikola auto'
 alias p="ping 8.8.8.8"
 alias pf='python -m pip freeze'
