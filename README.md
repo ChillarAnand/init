@@ -50,15 +50,6 @@ dockerd-rootless-setuptool.sh install
 ```
 
 
-### Docker
-
-Docker bootstrap
-
-```sh
-curl https://raw.githubusercontent.com/ChillarAnand/init/main/archived/docker_init.sh | bash
-```
-
-
 ## Windows
 
 ```powershell
