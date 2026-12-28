@@ -316,7 +316,7 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 # npm global path
 command -v npm >/dev/null && export PATH="$(npm prefix -g)/bin:$PATH"
 
-export PATH="$HOME/.agentmemory/bin:$HOME/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
 
 gh() {
   local gh_account=$(git config github.account 2>/dev/null)
